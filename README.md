@@ -85,6 +85,6 @@ database/
     ├── create_companies_table.php
     └── ...
 
-Name: Your Name
+Name: Shikha Pandey
 
 GitHub:   https://github.com/rshikhaa/MultiTenant.git   
